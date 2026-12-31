@@ -1,0 +1,10 @@
+/.venv/
+/.env/
+/.tests/
+
+/.data/
+/.every/
+/. __pycache__ /
+/.folder/
+/.at any depth/
+
